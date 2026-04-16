@@ -1,0 +1,3 @@
+LIBRARY cpp_engine.cp314-mingw_x86_64_ucrt_gnu.pyd
+EXPORTS
+PyInit_cpp_engine
